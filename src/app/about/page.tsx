@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, TreePine, Users, Award, Heart, Leaf, MapPin, Clock } from "lucide-react";
+import { ArrowRight, TreePine, Users, Award, Heart, Leaf, Clock } from "lucide-react";
 
 const aboutSections = [
   {
@@ -348,6 +348,5 @@ export default function AboutPage() {
     </main>
   );
 }
-
 
 

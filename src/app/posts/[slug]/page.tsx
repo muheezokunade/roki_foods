@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { ArrowLeft, Clock, User, Calendar, Share2, BookOpen } from "lucide-react";
+import { ArrowLeft, User, Calendar, Share2, BookOpen } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PortableTextRenderer } from "@/components/PortableTextRenderer";
@@ -234,6 +234,5 @@ export default async function PostPage({ params }: PageProps) {
     </main>
   );
 }
-
 
 

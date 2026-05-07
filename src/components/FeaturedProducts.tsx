@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ChevronLeft, ChevronRight, ShoppingBag, ArrowRight } from "lucide-react";
+import { ShoppingBag, ArrowRight } from "lucide-react";
 import { useCartStore } from "@/stores/cart-store";
 
 const products = [
@@ -20,17 +20,10 @@ const categories = ["all", "oil", "seasoning", "gift"];
 export function FeaturedProducts() {
   const add = useCartStore((s) => s.add);
   const [activeCategory, setActiveCategory] = useState("all");
-  const [currentIndex, setCurrentIndex] = useState(0);
 
   const filteredProducts = activeCategory === "all" 
     ? products 
     : products.filter(p => p.category === activeCategory);
-
-  const itemsPerView = 3;
-  const maxIndex = Math.max(0, filteredProducts.length - itemsPerView);
-
-  const nextSlide = () => setCurrentIndex(prev => Math.min(prev + 1, maxIndex));
-  const prevSlide = () => setCurrentIndex(prev => Math.max(prev - 1, 0));
 
   return (
     <section className="py-24 bg-white">
@@ -66,7 +59,6 @@ export function FeaturedProducts() {
               key={category}
               onClick={() => {
                 setActiveCategory(category);
-                setCurrentIndex(0);
               }}
               className={`px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${
                 activeCategory === category
@@ -141,5 +133,4 @@ export function FeaturedProducts() {
     </section>
   );
 }
-
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, TreePine, Users, Award, Heart, Leaf, MapPin, Clock } from "lucide-react";
+import { ArrowRight, TreePine, Users, Award, Heart, Leaf, MapPin } from "lucide-react";
 import Image from "next/image";
 
 export default function StoryPage() {
@@ -458,5 +458,4 @@ export default function StoryPage() {
     </main>
   );
 }
-
 

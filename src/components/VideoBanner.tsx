@@ -1,7 +1,5 @@
 "use client";
 
-import Image from "next/image";
-
 export function VideoBanner() {
   return (
     <section className="py-16">
@@ -22,5 +20,4 @@ export function VideoBanner() {
     </section>
   );
 }
-
 

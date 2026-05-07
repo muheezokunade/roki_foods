@@ -30,7 +30,7 @@ export async function getSiteSettings() {
         promoBarCta
       }
     `);
-  } catch (error) {
+  } catch {
     console.warn('Sanity not available, using fallback data');
     return {
       title: 'Roki Foods',
@@ -59,7 +59,7 @@ export async function getFeaturedProducts() {
         featured
       }
     `);
-  } catch (error) {
+  } catch {
     console.warn('Sanity not available, using fallback data');
     return [];
   }
@@ -125,7 +125,7 @@ export async function getPosts() {
         featured
       }
     `);
-  } catch (error) {
+  } catch {
     console.warn('Sanity not available, using fallback data');
     return [];
   }
@@ -148,7 +148,7 @@ export async function getPost(slug: string) {
         seo
       }
     `, { slug });
-  } catch (error) {
+  } catch {
     console.warn('Sanity not available, using fallback data');
     return null;
   }
@@ -254,6 +254,5 @@ export async function getMediaItems() {
     }
   `);
 }
-
 
 

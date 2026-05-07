@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Leaf, Recycle, Users, Globe, ArrowRight, CheckCircle, Award } from "lucide-react";
+import { Leaf, Recycle, Users, Globe, ArrowRight, Award } from "lucide-react";
 
 const practices = [
   {
@@ -370,6 +370,5 @@ export default function SustainabilityPage() {
     </main>
   );
 }
-
 
 

@@ -62,7 +62,7 @@ function createDirectories() {
 function generatePlaceholders() {
   console.log('🎨 Generating placeholder images...');
 
-  placeholderImages.forEach(({ name, category, description }) => {
+  placeholderImages.forEach(({ name, description }) => {
     const svgContent = generateSVG(800, 600, description);
     const filePath = path.join(placeholderDir, name.replace('.jpg', '.svg'));
     
@@ -151,6 +151,5 @@ function main() {
 
 // Run the script
 main();
-
 
 

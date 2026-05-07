@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
 export function LifestyleCard() {
@@ -62,6 +61,5 @@ export function LifestyleCard() {
     </section>
   );
 }
-
 
 

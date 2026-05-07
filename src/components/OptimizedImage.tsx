@@ -90,9 +90,8 @@ export function OptimizedImage({
     );
   }
 
-  const imageProps = {
+  const sharedImageProps = {
     src: imageUrl,
-    alt,
     className: `${className} ${isLoading ? 'opacity-0' : 'opacity-100'} transition-opacity duration-300`,
     priority,
     onLoad: handleLoad,
@@ -100,11 +99,14 @@ export function OptimizedImage({
     quality,
     placeholder: placeholder as "blur" | "empty",
     blurDataURL: placeholder === "blur" ? defaultBlurDataURL : undefined,
-    ...(fill ? { fill: true } : { width, height }),
-    ...(sizes && { sizes }),
+    sizes,
   };
 
-  return <Image {...imageProps} />;
+  if (fill) {
+    return <Image {...sharedImageProps} alt={alt} fill />;
+  }
+
+  return <Image {...sharedImageProps} alt={alt} width={width || 800} height={height || 600} />;
 }
 
 // Specialized components for different use cases
@@ -160,6 +162,4 @@ export function ThumbnailImage({ src, alt, className = "" }: { src?: any; alt: s
     />
   );
 }
-
-
 

@@ -8,8 +8,6 @@ export async function GET(request: NextRequest) {
     const { searchParams } = new URL(request.url);
     const title = searchParams.get('title') || 'Roki Foods';
     const subtitle = searchParams.get('subtitle') || 'Sustainable Palm Oil & Natural Products';
-    const template = searchParams.get('template') || 'default';
-
     return new ImageResponse(
       (
         <div
