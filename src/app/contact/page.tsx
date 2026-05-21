@@ -24,7 +24,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone",
-    details: "+234 (0) 123 456 7890",
+    details: "+234 808 855 5859",
     description: "Mon-Fri, 8AM-6PM WAT"
   },
   {
@@ -35,9 +35,9 @@ const contactInfo = [
   },
   {
     icon: MapPin,
-    title: "Branch Office",
-    details: "Lagos, Nigeria",
-    description: "Business District"
+    title: "Instagram",
+    details: "@roki_foods",
+    description: "Follow us for product updates"
   }
 ];
 

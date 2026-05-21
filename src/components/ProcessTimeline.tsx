@@ -72,14 +72,18 @@ export function ProcessTimeline() {
             className="relative"
           >
             <div className="aspect-[4/3] bg-gradient-to-br from-[#2E7D32] to-[#0B3D2E] rounded-2xl overflow-hidden relative">
-              {/* Placeholder for palm plantation image */}
-              <div className="absolute inset-0 bg-black/20" />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-white/80 text-center">
-                  <Sprout className="h-16 w-16 mx-auto mb-4" />
-                  <p className="text-lg font-medium">Sustainable Palm Cultivation</p>
-                </div>
-              </div>
+              <video
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                className="absolute inset-0 h-full w-full object-cover"
+              >
+                <source src="/videos/dom.MP4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+              <div className="absolute inset-0 bg-black/10" />
             </div>
           </motion.div>
 

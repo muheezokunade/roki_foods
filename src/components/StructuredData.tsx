@@ -34,13 +34,13 @@ export function OrganizationStructuredData() {
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+1-555-123-4567",
+      telephone: "+234-808-855-5859",
       contactType: "customer service",
-      email: "hello@rokifoods.com",
+      email: "info@rokifoods.com",
     },
     sameAs: [
       "https://facebook.com/rokifoods",
-      "https://instagram.com/rokifoods",
+      "https://www.instagram.com/roki_foods",
       "https://twitter.com/rokifoods",
     ],
   };

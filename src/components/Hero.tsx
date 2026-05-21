@@ -13,12 +13,11 @@ export function Hero() {
           muted 
           loop 
           playsInline
+          preload="metadata"
           className="absolute inset-0 w-full h-full object-cover"
         >
-          <source 
-            src="https://www.gaiaherbs.com/cdn/shop/videos/c/vp/04eedefc4f8248559842909d6d0e0c5e/04eedefc4f8248559842909d6d0e0c5e.HD-1080p-7.2Mbps-57598770.mp4?v=0" 
-            type="video/mp4" 
-          />
+          <source src="/videos/hero.MP4" type="video/mp4" />
+          Your browser does not support the video tag.
         </video>
         {/* Overlay for text readability */}
         <div className="absolute inset-0 bg-black/30" />
@@ -107,5 +106,4 @@ export function Hero() {
     </section>
   );
 }
-
 

@@ -73,13 +73,13 @@ export function Footer() {
             
             {/* Social Links */}
             <div className="flex items-center gap-3">
-              <a href="#" className="p-2 rounded-full bg-white border border-[color:var(--clay-300)]/60 hover:bg-[color:var(--mist-100)] transition-colors">
+              <a href="#" aria-label="Facebook" className="p-2 rounded-full bg-white border border-[color:var(--clay-300)]/60 hover:bg-[color:var(--mist-100)] transition-colors">
                 <Facebook className="h-4 w-4 text-[color:var(--leaf-900)]" />
               </a>
-              <a href="#" className="p-2 rounded-full bg-white border border-[color:var(--clay-300)]/60 hover:bg-[color:var(--mist-100)] transition-colors">
+              <a href="https://www.instagram.com/roki_foods" target="_blank" rel="noreferrer" aria-label="Instagram" className="p-2 rounded-full bg-white border border-[color:var(--clay-300)]/60 hover:bg-[color:var(--mist-100)] transition-colors">
                 <Instagram className="h-4 w-4 text-[color:var(--leaf-900)]" />
               </a>
-              <a href="#" className="p-2 rounded-full bg-white border border-[color:var(--clay-300)]/60 hover:bg-[color:var(--mist-100)] transition-colors">
+              <a href="#" aria-label="Twitter" className="p-2 rounded-full bg-white border border-[color:var(--clay-300)]/60 hover:bg-[color:var(--mist-100)] transition-colors">
                 <Twitter className="h-4 w-4 text-[color:var(--leaf-900)]" />
               </a>
             </div>
@@ -120,11 +120,11 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
             <div className="flex items-center justify-center md:justify-start gap-2 text-[color:var(--bark-900)]/70">
               <Mail className="h-4 w-4 text-[color:var(--leaf-600)]" />
-              <span className="text-sm">hello@rokifoods.com</span>
+              <a href="mailto:info@rokifoods.com" className="text-sm hover:text-[color:var(--leaf-600)] transition-colors">info@rokifoods.com</a>
             </div>
             <div className="flex items-center justify-center md:justify-start gap-2 text-[color:var(--bark-900)]/70">
               <Phone className="h-4 w-4 text-[color:var(--leaf-600)]" />
-              <span className="text-sm">+1 (555) 123-4567</span>
+              <a href="tel:+2348088555859" className="text-sm hover:text-[color:var(--leaf-600)] transition-colors">+234 808 855 5859</a>
             </div>
             <div className="flex items-center justify-center md:justify-start gap-2 text-[color:var(--bark-900)]/70">
               <MapPin className="h-4 w-4 text-[color:var(--leaf-600)]" />
@@ -152,5 +152,4 @@ export function Footer() {
     </footer>
   );
 }
-
 
